@@ -1,0 +1,41 @@
+{
+  "checkpoints_sha256": {
+    "11": "2c281c83ff83360bec4dec63ad1e45afb2de6133dc07b18c2e82c8d018de3279",
+    "23": "84878e4a1e99173a13ea09611c882d3b686e11851bc31bfaab01c1ed9bc0ac34",
+    "37": "c4146d8f69cd2a3f944acfb0ff41927026031dba8807bd7f05e1371003a149bb"
+  },
+  "device": "cuda",
+  "environment": {
+    "gpu": "NVIDIA GeForce RTX 4060 Ti",
+    "packages": {
+      "PyYAML": "6.0.3",
+      "gstools": null,
+      "matplotlib": "3.10.8",
+      "numpy": "2.2.6",
+      "scikit-mps": null,
+      "scipy": "1.15.3"
+    },
+    "python": "3.10.19",
+    "torch": "2.9.0+cu128",
+    "torch_cuda_build": "12.8"
+  },
+  "manifest_sha256": "48ec0924b76a1cca26715bb77566646dacb5fe9a3252471f8e4690aae8e01030",
+  "observations": {
+    "heldout_holes": 4,
+    "mask_seed": 42,
+    "noise_rate": 0.0,
+    "num_holes": 8,
+    "samples_per_hole": 12
+  },
+  "optimization": {
+    "lr": 0.03,
+    "mode": "latent",
+    "prior_weight": 0.01,
+    "project_observed": false,
+    "steps": 25
+  },
+  "reference_source_sha256": "2bbb423c62e8ca17cd8045d98cc62fcd123d0a0ade27c6dd2ef72cd52c91d5c3",
+  "schema": 1,
+  "script_sha256": "1c0bacfbc7ad017ab5c7f6237449d9cc2be6d8749cebcebfe71cad3c575bfa78",
+  "training_config_sha256": "50954ff609350464c06b2694ca5360977c5035c7f9839f05fb250c4f00ed0740"
+}

@@ -1,0 +1,155 @@
+{
+  "format": "geovae-matched-latent-source-data-index-v1",
+  "auxiliary_files_sha256": {
+    "README.md": "39461acc325014bc353aeab2a76a25f95dee23db984be9c29ab8370b78567bf9",
+    "summarize_matched.py": "eb2d310d0dae252fc6d0d6b08db10aaf068875a42be6df952786f69d2bffc530",
+    "run_matched.py": "1c0bacfbc7ad017ab5c7f6237449d9cc2be6d8749cebcebfe71cad3c575bfa78"
+  },
+  "benchmark_dependencies_sha256": {
+    "../SOURCE_DATA_INDEX.json": "758227198e3c068a9037260d8038dbae6c946ffa855604f7c5c3ac900b72952c",
+    "../SOURCE_INPUT_HASHES.json": "c9cebb2367a691fba5fbbd7dcebcc2eda1ae78978a9a79bea213bd514f359574",
+    "../files/primary/recomputed_per_case.csv": "811b19b1c0dfcfd90e5e55d5ed69ce487c68e36f658c453d3c80e15aaab75f00",
+    "../files/training/selected_checkpoints_and_runtime.csv": "e5b6df909fb6bbfa7e8b3c866df0248cad4c57ee6e041eac46100951299cf959"
+  },
+  "scope": "Second-round reviewer response. Original evidence is indexed in the parent directory. Logical source paths refer to author records, and file paths resolve relative to this addendum.",
+  "source_data_files": [
+    {
+      "file": "matched_summary.json",
+      "group": "sealed_test",
+      "bytes": 19125,
+      "sha256": "4b68660fdb855698e601b59c55995b0e25d68a6cb67291eccea46f59c373fdb6",
+      "rows": null,
+      "columns": null,
+      "logical_sources": [
+        "gpt_thinking/geovae_minor2_experiment/original750_matched/matched_summary.json"
+      ],
+      "source_sha256": {
+        "gpt_thinking/geovae_minor2_experiment/original750_matched/matched_summary.json": "4b68660fdb855698e601b59c55995b0e25d68a6cb67291eccea46f59c373fdb6"
+      },
+      "denominator": "750 sealed synthetic test volumes from 150 generating parents, paired within the same volume and each of training seeds 11, 23 and 37.",
+      "transform": "byte-identical archived copy",
+      "undefined_or_scope_note": "Parent-equal means and pointwise percentile bootstrap intervals conditional on the fitted models."
+    },
+    {
+      "file": "matched_parent_differences.csv",
+      "group": "sealed_test",
+      "bytes": 471131,
+      "sha256": "9607ec69a22e10b052321d2d88037715b61c55e34e625eca2d84bffcf352e6af",
+      "rows": 6000,
+      "columns": 5,
+      "logical_sources": [
+        "gpt_thinking/geovae_minor2_experiment/original750_matched/matched_parent_differences.csv"
+      ],
+      "source_sha256": {
+        "gpt_thinking/geovae_minor2_experiment/original750_matched/matched_parent_differences.csv": "9607ec69a22e10b052321d2d88037715b61c55e34e625eca2d84bffcf352e6af"
+      },
+      "denominator": "750 sealed synthetic test volumes from 150 generating parents, paired within the same volume and each of training seeds 11, 23 and 37.",
+      "transform": "byte-identical archived copy",
+      "undefined_or_scope_note": "Five signed paired contrasts by eight metrics and 150 parents. Surface distances use valid pairs."
+    },
+    {
+      "file": "basic_vae_latent_per_case.csv",
+      "group": "sealed_test",
+      "bytes": 912353,
+      "sha256": "284085b6bb8d001861fe052c67e2d125cb0b406217c59663a4fb15bd2ba9f948",
+      "rows": 2250,
+      "columns": 34,
+      "logical_sources": [
+        "gpt_thinking/geovae_minor2_experiment/original750_matched/per_case.csv"
+      ],
+      "source_sha256": {
+        "gpt_thinking/geovae_minor2_experiment/original750_matched/per_case.csv": "284085b6bb8d001861fe052c67e2d125cb0b406217c59663a4fb15bd2ba9f948"
+      },
+      "denominator": "750 sealed synthetic test volumes from 150 generating parents, paired within the same volume and each of training seeds 11, 23 and 37.",
+      "transform": "byte-identical archived copy",
+      "undefined_or_scope_note": "Synthetic-only Basic VAE + latent refinement ledger. Method-threshold and common-0.5 observation errors are recorded in separate columns."
+    },
+    {
+      "file": "basic_vae_latent_threshold.json",
+      "group": "sealed_test",
+      "bytes": 853,
+      "sha256": "fb1e46eb14c9f6d00384d4e241aee82180464de02d8e1136ed95dd655743d05e",
+      "rows": null,
+      "columns": null,
+      "logical_sources": [
+        "gpt_thinking/geovae_minor2_experiment/original750_matched/threshold.json"
+      ],
+      "source_sha256": {
+        "gpt_thinking/geovae_minor2_experiment/original750_matched/threshold.json": "fb1e46eb14c9f6d00384d4e241aee82180464de02d8e1136ed95dd655743d05e"
+      },
+      "denominator": "750 separate validation volumes from 150 generating parents and three training seeds.",
+      "transform": "byte-identical archived copy",
+      "undefined_or_scope_note": "The validation-selected Basic VAE + latent refinement threshold is 0.35."
+    },
+    {
+      "file": "basic_vae_latent_run_identity.json",
+      "group": "sealed_test",
+      "bytes": 1312,
+      "sha256": "fb9d068a08c70dbc693bf58a888452947e631778edd0fa33a771f8195d6e4d07",
+      "rows": null,
+      "columns": null,
+      "logical_sources": [
+        "gpt_thinking/geovae_minor2_experiment/original750_matched/run_identity.json"
+      ],
+      "source_sha256": {
+        "gpt_thinking/geovae_minor2_experiment/original750_matched/run_identity.json": "fb9d068a08c70dbc693bf58a888452947e631778edd0fa33a771f8195d6e4d07"
+      },
+      "denominator": "750 sealed synthetic test volumes from 150 generating parents, paired within the same volume and each of training seeds 11, 23 and 37.",
+      "transform": "byte-identical archived copy",
+      "undefined_or_scope_note": "Contains hash identities and environment metadata. Underlying arrays and model tensors are outside the package."
+    },
+    {
+      "file": "five_split_validation.csv",
+      "group": "five_split_validation",
+      "bytes": 559,
+      "sha256": "418a1d46c02d3fb9ecc2f38abe144e24db2811e7acc0a44e1bce23234a5ee630",
+      "rows": 5,
+      "columns": 9,
+      "logical_sources": [
+        "revision_article_2/temp/vae runs/group_01/base_vae/summary.csv",
+        "revision_article_2/temp/vae runs/group_02/base_vae/summary.csv",
+        "revision_article_2/temp/vae runs/group_03/base_vae/summary.csv",
+        "revision_article_2/temp/vae runs/group_04/base_vae/summary.csv",
+        "revision_article_2/temp/vae runs/group_05/base_vae/summary.csv",
+        "revision_article_2/temp/geovae runs/group_01/geovae/summary.csv",
+        "revision_article_2/temp/geovae runs/group_02/geovae/summary.csv",
+        "revision_article_2/temp/geovae runs/group_03/geovae/summary.csv",
+        "revision_article_2/temp/geovae runs/group_04/geovae/summary.csv",
+        "revision_article_2/temp/geovae runs/group_05/geovae/summary.csv"
+      ],
+      "source_sha256": {
+        "revision_article_2/temp/vae runs/group_01/base_vae/summary.csv": "33f5d11dd274575a1d14eca3f44f9663bb174164488279e9d7f86d54c4051568",
+        "revision_article_2/temp/vae runs/group_02/base_vae/summary.csv": "b6ad63213dc5e8d2528b26ef72de8950782c0176febc116554fdd22b2401e7a3",
+        "revision_article_2/temp/vae runs/group_03/base_vae/summary.csv": "c4c539a356f0cfdcb699bdfdeaa7b98dc35464b89e94579ebaf1dbc00e9e1b64",
+        "revision_article_2/temp/vae runs/group_04/base_vae/summary.csv": "304370109b55098615783c7428da001b22d4f58631fa333eea916e542d23a199",
+        "revision_article_2/temp/vae runs/group_05/base_vae/summary.csv": "42edbde3e49371f0ce70282c5551b79960d0d883bdb2e9cccfbb56a6f7c0ca8b",
+        "revision_article_2/temp/geovae runs/group_01/geovae/summary.csv": "f3da4e94cc9241257bee93a40b67a22cdf0fc9a22025a5f34577fb796c634f7d",
+        "revision_article_2/temp/geovae runs/group_02/geovae/summary.csv": "871f555f720d5296819830a07b66c2067e55433fb359c49dfffc0d578757a2a9",
+        "revision_article_2/temp/geovae runs/group_03/geovae/summary.csv": "da138bce6737a5b35651c74da693374c1c0b9575bbf89cf85115650419792d91",
+        "revision_article_2/temp/geovae runs/group_04/geovae/summary.csv": "672afa99560571df0064e7ae916a53d933654b282c3b1237d02b6093dab25c4c",
+        "revision_article_2/temp/geovae runs/group_05/geovae/summary.csv": "9b177b0bd914bd4cb20f9df2b22b3dfab573995708b0526e92e304b096758e42"
+      },
+      "denominator": "Five paired training/validation partitions, 3,500 training and 500 validation volumes per partition, training seed 11.",
+      "transform": "Extract and align the four archived blind-IoU means by comparison ID. The signed difference equals GeoVAE + latent refinement minus Basic VAE + latent refinement.",
+      "undefined_or_scope_note": "Descriptive partition-level validation means. The five partitions have overlapping validation samples. Per-case identities and manifests are outside this addendum."
+    }
+  ],
+  "analysis_scripts": [
+    {
+      "file": "summarize_matched.py",
+      "scope": "Recomputes all matched scalar outputs from the supplied ledgers.",
+      "logical_source": "gpt_thinking/geovae_revision_followup_20261126/analysis/summarize_matched.py",
+      "sha256": "eb2d310d0dae252fc6d0d6b08db10aaf068875a42be6df952786f69d2bffc530",
+      "bytes": 10170,
+      "transform": "byte-identical archived copy"
+    },
+    {
+      "file": "run_matched.py",
+      "scope": "Records the inference that produced the new Basic VAE + latent refinement ledger.",
+      "logical_source": "gpt_thinking/geovae_revision_followup_20261126/analysis/run_matched.py",
+      "sha256": "1c0bacfbc7ad017ab5c7f6237449d9cc2be6d8749cebcebfe71cad3c575bfa78",
+      "bytes": 10209,
+      "transform": "byte-identical archived copy"
+    }
+  ]
+}

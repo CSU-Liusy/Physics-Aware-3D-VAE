@@ -1,0 +1,594 @@
+{
+  "design": {
+    "test_volumes": 750,
+    "independent_parents": 150,
+    "model_seeds": [
+      11,
+      23,
+      37
+    ],
+    "matched_case_runs_per_arm": 2250,
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 20261025,
+    "estimator": "Mean over valid case and seed pairs within each parent, then equal-parent mean.",
+    "interval": "Pointwise 95% percentile parent bootstrap, conditional on the three trained fits.",
+    "paired_surface_rule": "A pair contributes only when the surface metric is defined in every arm of the contrast.",
+    "effect_sign": "Positive means larger in the candidate. Lower Brier, error and distance scores are preferable."
+  },
+  "methods": {
+    "base_vae": {
+      "metrics": {
+        "blind_iou": {
+          "mean": 0.48762324895357173,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 0.47587322094941154,
+          "ci_high": 0.4999530475633255
+        },
+        "blind_dice": {
+          "mean": 0.6467630594055829,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 0.6357816733836857,
+          "ci_high": 0.6582029544998361
+        },
+        "hd95": {
+          "mean": 2.828315944898585,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 2.7440091802029523,
+          "ci_high": 2.9111121094711683
+        },
+        "chamfer": {
+          "mean": 1.0646345581248962,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 1.037448191431243,
+          "ci_high": 1.0916351701586176
+        },
+        "brier_blind": {
+          "mean": 0.009808426566421986,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 0.009437255369675242,
+          "ci_high": 0.01017336406545041
+        },
+        "hidden_error": {
+          "mean": 0.011944444444444443,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 0.010888888888888889,
+          "ci_high": 0.013000231481481477
+        },
+        "observed_mse_truth": {
+          "mean": 0.0005513834232752129,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 0.00041794400802517553,
+          "ci_high": 0.0006966896411504493
+        },
+        "observed_error_0p5": {
+          "mean": 0.0006620370370370369,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 0.00048148148148148144,
+          "ci_high": 0.0008612268518518513
+        }
+      },
+      "seed_ious": {
+        "11": 0.48694334505090164,
+        "23": 0.4930315508507788,
+        "37": 0.48289485095903456
+      }
+    },
+    "geovae": {
+      "metrics": {
+        "blind_iou": {
+          "mean": 0.48500345481748885,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 0.4730741988046228,
+          "ci_high": 0.4972364337596833
+        },
+        "blind_dice": {
+          "mean": 0.6448413440621781,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 0.6337314363538368,
+          "ci_high": 0.6563914596436751
+        },
+        "hd95": {
+          "mean": 2.878108200268376,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 2.7963075066083656,
+          "ci_high": 2.961413016081296
+        },
+        "chamfer": {
+          "mean": 1.0735796243187348,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 1.0461844647196823,
+          "ci_high": 1.1007508173450977
+        },
+        "brier_blind": {
+          "mean": 0.009925445038721791,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 0.009536377931722545,
+          "ci_high": 0.010301692898480947
+        },
+        "hidden_error": {
+          "mean": 0.011824074074074072,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 0.010814814814814815,
+          "ci_high": 0.012870601851851848
+        },
+        "observed_mse_truth": {
+          "mean": 0.0005211072131623868,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 0.0003934472075189108,
+          "ci_high": 0.000665605020076828
+        },
+        "observed_error_0p5": {
+          "mean": 0.000648148148148148,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 0.0004722222222222222,
+          "ci_high": 0.0008334490740740735
+        }
+      },
+      "seed_ious": {
+        "11": 0.4860273929998367,
+        "23": 0.4844729079761142,
+        "37": 0.4845100634765153
+      }
+    },
+    "geovae_latent": {
+      "metrics": {
+        "blind_iou": {
+          "mean": 0.4920549723966095,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 0.48022391353359717,
+          "ci_high": 0.503975976574739
+        },
+        "blind_dice": {
+          "mean": 0.6513875960247172,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 0.6401425351856532,
+          "ci_high": 0.6623218042196002
+        },
+        "hd95": {
+          "mean": 2.8101571520949467,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 2.725595461422842,
+          "ci_high": 2.8954627793903263
+        },
+        "chamfer": {
+          "mean": 1.0415466916162697,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 1.0146424658429865,
+          "ci_high": 1.068594708139441
+        },
+        "brier_blind": {
+          "mean": 0.00971954519705226,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 0.009317084362996844,
+          "ci_high": 0.01011421047672112
+        },
+        "hidden_error": {
+          "mean": 0.011435185185185184,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 0.010323842592592591,
+          "ci_high": 0.012564814814814813
+        },
+        "observed_mse_truth": {
+          "mean": 4.9852624640677754e-05,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 2.6548510964921427e-05,
+          "ci_high": 8.120802962249495e-05
+        },
+        "observed_error_0p5": {
+          "mean": 2.7777777777777776e-05,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 4.629629629629629e-06,
+          "ci_high": 6.48148148148148e-05
+        }
+      },
+      "seed_ious": {
+        "11": 0.4908248605825679,
+        "23": 0.49561286047229175,
+        "37": 0.4897271961349688
+      }
+    },
+    "base_vae_latent": {
+      "metrics": {
+        "blind_iou": {
+          "mean": 0.4930828271487428,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 0.48058298137246835,
+          "ci_high": 0.5053891720150625
+        },
+        "blind_dice": {
+          "mean": 0.6520943886389625,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 0.6405924561481029,
+          "ci_high": 0.6635248462870649
+        },
+        "hd95": {
+          "mean": 2.774190430825948,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 2.689173625179124,
+          "ci_high": 2.8633697974688594
+        },
+        "chamfer": {
+          "mean": 1.0315771521656536,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 1.0034794380789844,
+          "ci_high": 1.0594930680754988
+        },
+        "brier_blind": {
+          "mean": 0.00960352419772082,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 0.009224618409191154,
+          "ci_high": 0.009973200436283108
+        },
+        "hidden_error": {
+          "mean": 0.011425925925925924,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 0.010323842592592593,
+          "ci_high": 0.012527777777777777
+        },
+        "observed_mse_truth": {
+          "mean": 5.018309872981713e-05,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 2.5521813013800507e-05,
+          "ci_high": 8.342259033407698e-05
+        },
+        "observed_error_0p5": {
+          "mean": 3.24074074074074e-05,
+          "independent_parents": 150,
+          "valid_case_runs": 2250,
+          "ci_low": 4.629629629629629e-06,
+          "ci_high": 6.944444444444444e-05
+        }
+      },
+      "seed_ious": {
+        "11": 0.49075749850960637,
+        "23": 0.49246979611068886,
+        "37": 0.496021186825933
+      }
+    }
+  },
+  "effects": {
+    "basic_latent_gain": {
+      "blind_iou": {
+        "mean": 0.005459578195171106,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": 0.0018907517182715158,
+        "ci_high": 0.00922710131191079
+      },
+      "blind_dice": {
+        "mean": 0.005331329233379747,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": 0.0018205767169977042,
+        "ci_high": 0.008901506527765266
+      },
+      "hd95": {
+        "mean": -0.054125514072637305,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -0.07813909388449972,
+        "ci_high": -0.030097801761933708
+      },
+      "chamfer": {
+        "mean": -0.03305740595924244,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -0.04246012770816936,
+        "ci_high": -0.0239978367994951
+      },
+      "brier_blind": {
+        "mean": -0.0002049023687011666,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -0.0002896852048476123,
+        "ci_high": -0.00012131585235086603
+      },
+      "hidden_error": {
+        "mean": -0.0005185185185185184,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -0.0009629629629629629,
+        "ci_high": -7.384259259259376e-05
+      },
+      "observed_mse_truth": {
+        "mean": -0.0005012003245453958,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -0.0006303676411286999,
+        "ci_high": -0.00037947985410898927
+      },
+      "observed_error_0p5": {
+        "mean": -0.0006296296296296296,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -0.0008148148148148148,
+        "ci_high": -0.0004583333333333334
+      }
+    },
+    "geovae_latent_gain": {
+      "blind_iou": {
+        "mean": 0.0070515175791207325,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": 0.003616518643144504,
+        "ci_high": 0.010592708823619705
+      },
+      "blind_dice": {
+        "mean": 0.00654625196253924,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": 0.003023700369047729,
+        "ci_high": 0.010102397637940547
+      },
+      "hd95": {
+        "mean": -0.06795104817342916,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -0.09937411417886614,
+        "ci_high": -0.03856844625199961
+      },
+      "chamfer": {
+        "mean": -0.03203293270246489,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -0.0410019557345678,
+        "ci_high": -0.02348212738405386
+      },
+      "brier_blind": {
+        "mean": -0.000205899841669533,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -0.0002900123049608535,
+        "ci_high": -0.00012610691905849518
+      },
+      "hidden_error": {
+        "mean": -0.00038888888888888887,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -0.000861111111111111,
+        "ci_high": 7.430555555555436e-05
+      },
+      "observed_mse_truth": {
+        "mean": -0.0004712545885217088,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -0.0005981771728091689,
+        "ci_high": -0.0003582921922253531
+      },
+      "observed_error_0p5": {
+        "mean": -0.0006203703703703702,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -0.0008009259259259259,
+        "ci_high": -0.00045370370370370367
+      }
+    },
+    "geovae_minus_basic_both_refined": {
+      "blind_iou": {
+        "mean": -0.001027854752133289,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -0.003053055481955519,
+        "ci_high": 0.001093864384076438
+      },
+      "blind_dice": {
+        "mean": -0.0007067926142453544,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -0.0027598499528237934,
+        "ci_high": 0.0013773076358387806
+      },
+      "hd95": {
+        "mean": 0.035966721268999205,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": 0.01784368434248293,
+        "ci_high": 0.05442777205085335
+      },
+      "chamfer": {
+        "mean": 0.009969539450615983,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": 0.004061195813639893,
+        "ci_high": 0.015547625208595532
+      },
+      "brier_blind": {
+        "mean": 0.00011602099933144117,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": 5.240139535938701e-05,
+        "ci_high": 0.00018192309999786723
+      },
+      "hidden_error": {
+        "mean": 9.259259259259273e-06,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -0.0003243055555555556,
+        "ci_high": 0.0003518518518518518
+      },
+      "observed_mse_truth": {
+        "mean": -3.304740891393809e-07,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -7.15739363288454e-06,
+        "ci_high": 7.022854228983051e-06
+      },
+      "observed_error_0p5": {
+        "mean": -4.629629629629629e-06,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -1.3888888888888886e-05,
+        "ci_high": 0.0
+      }
+    },
+    "geovae_minus_basic_neither_refined": {
+      "blind_iou": {
+        "mean": -0.002619794136082915,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -0.005185303654563864,
+        "ci_high": -5.869846195949238e-05
+      },
+      "blind_dice": {
+        "mean": -0.001921715343404847,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -0.004492083758326027,
+        "ci_high": 0.000606968884863251
+      },
+      "hd95": {
+        "mean": 0.049792255369791066,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": 0.027646117462582442,
+        "ci_high": 0.07230121303476733
+      },
+      "chamfer": {
+        "mean": 0.008945066193838433,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": 0.001668403654290486,
+        "ci_high": 0.01625005359393476
+      },
+      "brier_blind": {
+        "mean": 0.0001170184722998076,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": 4.7087040331421625e-05,
+        "ci_high": 0.00018925750745046462
+      },
+      "hidden_error": {
+        "mean": -0.00012037037037037036,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -0.00047222222222222213,
+        "ci_high": 0.00023148148148148144
+      },
+      "observed_mse_truth": {
+        "mean": -3.0276210112826253e-05,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -8.865315033265048e-05,
+        "ci_high": 3.108422327151512e-05
+      },
+      "observed_error_0p5": {
+        "mean": -1.388888888888888e-05,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -0.00011122685185185184,
+        "ci_high": 9.259259259259259e-05
+      }
+    },
+    "difference_of_gains": {
+      "blind_iou": {
+        "mean": 0.0015919393839496265,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -0.0006688765368549083,
+        "ci_high": 0.003933662408906477
+      },
+      "blind_dice": {
+        "mean": 0.0012149227291594921,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -0.0010019952729596424,
+        "ci_high": 0.0035259534818028776
+      },
+      "hd95": {
+        "mean": -0.013825534100791846,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -0.03849430459907451,
+        "ci_high": 0.01066311150689141
+      },
+      "chamfer": {
+        "mean": 0.001024473256777551,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -0.005603282823142935,
+        "ci_high": 0.007116117756301037
+      },
+      "brier_blind": {
+        "mean": -9.974729683664033e-07,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -6.056653769790298e-05,
+        "ci_high": 5.4108260176144515e-05
+      },
+      "hidden_error": {
+        "mean": 0.00012962962962962955,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -0.00036111111111111104,
+        "ci_high": 0.0005650462962962952
+      },
+      "observed_mse_truth": {
+        "mean": 2.9945736023686872e-05,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -3.0961889495208796e-05,
+        "ci_high": 8.74234479000274e-05
+      },
+      "observed_error_0p5": {
+        "mean": 9.259259259259249e-06,
+        "independent_parents": 150,
+        "valid_case_runs": 2250,
+        "ci_low": -9.722222222222223e-05,
+        "ci_high": 0.00010659722222222158
+      }
+    }
+  },
+  "observed_hit_groups": {
+    "no_positive_hit": {
+      "test_volumes": 224,
+      "independent_parents": 119,
+      "blind_iou": {
+        "base_vae": 0.40909481285807753,
+        "geovae": 0.41132911512237635,
+        "geovae_latent": 0.4163606135094902,
+        "base_vae_latent": 0.41777009943636534
+      }
+    },
+    "positive_hit": {
+      "test_volumes": 526,
+      "independent_parents": 150,
+      "blind_iou": {
+        "base_vae": 0.517868467045461,
+        "geovae": 0.5141507093441576,
+        "geovae_latent": 0.5218452546886447,
+        "base_vae_latent": 0.5218344154978589
+      }
+    }
+  }
+}

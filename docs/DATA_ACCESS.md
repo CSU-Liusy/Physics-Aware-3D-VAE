@@ -1,11 +1,14 @@
 # Data download and placement
 
-The author confirms the original Baidu Netdisk share as the download location for the 5,000 datasets:
+## Frozen evaluation grids
+
+The revised quantitative benchmark uses 5,000 binary occupancy grids generated
+by the archived `procedural-lens-v1` workflow. The author-designated synthetic
+data share is listed below. Use downloaded arrays for the benchmark only after
+they match the frozen manifest.
 
 > **Download link:** [https://pan.baidu.com/s/1yfQY1he1xiwN17aZ6kE0jw?pwd=gq2p](https://pan.baidu.com/s/1yfQY1he1xiwN17aZ6kE0jw?pwd=gq2p)  
 > **Extraction Code:** `gq2p`
-
-Upload this repository directory directly to GitHub. Dataset files are downloaded separately; no new ZIP distribution is required by this code release.
 
 ## Revised workflow
 
@@ -45,8 +48,11 @@ The optional first command reconstructs the 5,000 frozen procedural inputs from
 their recorded parameters. It checks the manifest and archived generator SHA256,
 then checks both occupancy bytes and serialized NPY bytes before installing each
 missing file. Existing differing files cause failure and are never replaced. The
-manifest, split and scientific results remain unchanged. This does not convert
-old PLY meshes into the revised benchmark.
+manifest, split and scientific results remain unchanged. The archived seeds and
+parameters describe replay of the frozen grids. The historical VoxelOreGen seed
+values and a source mesh filename-to-grid ID mapping are unavailable in the
+archived records. See [Synthetic data provenance](../README.md#synthetic-data-provenance)
+for the author-reported generation and curation procedure.
 
 `--check-only` writes no input files and returns exit code 2 for missing but exactly
 replayable inputs; `--case-id syn-p000000-v0` selects one manifest case for a small
@@ -55,6 +61,19 @@ files can be reused after an interruption. The recorded formal environment is
 Python 3.10.20 with NumPy 1.26.4; any byte mismatch stops with an error instead of
 weakening identity checks. This is data preparation, not a new model experiment.
 
-## Link provenance
+## Historical VoxelOreGen mesh collection
 
-The location above is supplied and confirmed by the author. Its remote contents were not independently downloaded and compared during this repository edit; local file validation remains mandatory. No scientific input, score or comparison was changed by restoring the link. See `DATA_ACCESS.json` for the machine-readable distribution record.
+The historical collection contains 20,000 candidate meshes, including
+5,000 manually selected meshes and 15,000 remaining candidates. The
+project's historical archive `mining_ply_data.zip` is listed as containing the
+15,000 remaining candidate meshes.
+
+- [Baidu Netdisk](https://pan.baidu.com/s/1R6bvNRcXQahQMayiiiWYHw?pwd=nn8i)
+- Extraction code `nn8i`
+
+The two download entries give access to the author-designated share and to the
+historical archive listed by the project. The remote archive contents were
+not independently inspected. See `DATA_ACCESS.json` for the machine-readable
+distribution record and the [matched latent-refinement
+addendum](../revision/evidence/source_data/matched_latent/README.md) for
+the second-round scalar data and scripts.
