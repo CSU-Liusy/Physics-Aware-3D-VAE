@@ -1,0 +1,40 @@
+{
+  "format": "geovae-baidu-folder-data-v2",
+  "distribution": "Author-designated external synthetic-data share plus exact reconstruction of the frozen procedural grids. Raw arrays are outside the code repository.",
+  "current_download_url": "https://pan.baidu.com/s/1yfQY1he1xiwN17aZ6kE0jw?pwd=gq2p",
+  "current_extraction_code": "gq2p",
+  "publication_status": "AUTHOR_CONFIRMED_EXISTING_SHARE_LINK",
+  "author_confirmation": "The author supplied the synthetic-data share URL. The frozen manifest and per-file hashes determine the benchmark input identities.",
+  "remote_contents_independently_downloaded_and_verified": false,
+  "runtime_requires_manifest_match": true,
+  "grid_count": 5000,
+  "expected_grid_shape": [
+    32,
+    32,
+    32
+  ],
+  "repository_manifest": "revision/protocol/manifest.json",
+  "manifest_sha256": "48ec0924b76a1cca26715bb77566646dacb5fe9a3252471f8e4690aae8e01030",
+  "installed_grid_directory": "revision/protocol/grids",
+  "file_list_and_per_file_hashes": "revision/protocol/manifest.json",
+  "zip_packaging_required": false,
+  "arrays_in_github_tree": false,
+  "scientific_results_removed": 0,
+  "new_scientific_computation": false,
+  "exact_restore_entry": "python revision/restore_benchmark.py",
+  "exact_restore_checks": "Frozen manifest and archived generator SHA256, occupancy SHA256 and serialized NPY SHA256; never overwrite existing mismatched files.",
+  "bounded_software_validation": "revision/restore_benchmark_validation.json (3 exact inputs, 8 checks; not a repeat of the earlier full5000 replay or training)",
+  "benchmark_identity": "5,000 separately generated procedural-lens-v1 occupancy grids.",
+  "historical_mesh_collection": {
+    "generator": "VoxelOreGen",
+    "candidate_meshes": 20000,
+    "curated_meshes": 5000,
+    "remaining_candidate_meshes": 15000,
+    "archive_name": "mining_ply_data.zip",
+    "archive_listed_scope": "15,000 remaining historical candidate meshes",
+    "existing_project_archive_url": "https://pan.baidu.com/s/1R6bvNRcXQahQMayiiiWYHw?pwd=nn8i",
+    "archive_extraction_code": "nn8i",
+    "archive_bytes_independently_verified": false,
+    "per_file_mapping_to_frozen_grid_ids_documented": false
+  }
+}
