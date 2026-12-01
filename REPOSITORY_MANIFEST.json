@@ -35,8 +35,8 @@
   },
   "all_nonarray_files": {
     ".gitignore": "1f93901d8326b7fe54f17a10aee7496a030d968f464ba0f09e23fd7b8eeb3a46",
-    "docs/DATA_ACCESS.json": "1e9a752fd656c2132662f4092a1676f94611f7c4e53b6cd36079b8a49c701426",
-    "docs/DATA_ACCESS.md": "e5227476d9c4a2109f1e22ea2f6b0a96db63f5eac19bb87a2b025b09e3c13a40",
+    "docs/DATA_ACCESS.json": "216c11caf3932341fe5ebcce0f4e96ebe3e6a2a183c64b47800fbbf4edd0ce82",
+    "docs/DATA_ACCESS.md": "a4c3b4cc2c2a04a4a695952dba6be819553bcf70e1691037d628e7cddd226909",
     "docs/REVISION_GUIDE.md": "3e58f3610d5d27ec76d7c49c2fb5c709b12a260dbc1ae7b136394147e6d16abf",
     "legacy/comparisons/__init__.py": "f1945cd6c19e56b3c1c78943ef5ec18116907a4ca1efc40a57d48ab1db7adfc5",
     "legacy/comparisons/models/interpolation.py": "b6dca76a29a0622b16363b4571aae26571ed56431dd0eaba0475a8982543289a",
@@ -62,7 +62,7 @@
     "legacy/verify_constraints.py": "f4d12b2b21c70b01df07a2ee114b71c9ddbef7a143397c36d0e43c911cd37538",
     "LICENSING.md": "935aef70b71bda709125bfca2adba6d40e7965e8b76bfce4eef855b98caf31d0",
     "main.py": "9eba8c3613686663ddf54997b5591075621ab666ab294dd0c3eb5f197e301cde",
-    "README.md": "e15485a4aa4b37a3162989ffa3648d375f880b4b01c486ce6087070ca64f3b8e",
+    "README.md": "bb5863f946625a05b7259626b8f15cce9a4ddf3f9f609c3093f7d43500daf58f",
     "repository_safety.py": "7589a98ca9adccdbb39e43dd1ee1f16ebd7193c434b7371760d45f23705722fc",
     "requirements.txt": "ff7b02a013b0b57c6d68932bcf403f102daa05924ab0512a9fc63cf89c9660df",
     "revision/.gitignore": "12907358fd4f609992b196a5849d645071193d92a38dc812deebc0ffb612f398",
@@ -182,7 +182,7 @@
     "revision/supplemental/reference/render_complex_synthetic.py": "80a973a393eb75e3624ff9317d5a5807b496f8ca2866771ecbadc36947f21d64",
     "revision/supplemental/reference/secondary_ablation_contrasts.py": "632aa4a42500ef1d1591bc32dea78f418c2dbde0fe6dd5b31a1c448cc74cd781",
     "revision/supplemental/reference/SOURCE_PROVENANCE.json": "6a13178ffed87cec1e4b1897729de8185d62c0030687c1662b682aa8e3a9bf38",
-    "revision/supplemental/secondary_contrasts.py": "6a76333cb3c9c3d1c0e0ac073be7be7d11f97047880bc931875b4ea6bb10dc33",
+    "revision/supplemental/secondary_contrasts.py": "9244384c5ac730a0508d7a045ee0bf993b2faf022070d682070005c00406957b",
     "revision/supplemental/verification/complex_plot_primitive_parity.json": "69458e9da66f774a49ae12fad995fb7ed6e4ce1765e898a5a1417c947d9cc602",
     "revision/supplemental/verification/secondary_reanalysis.json": "2b54aa3a4312f4da89698f0ff866efd0e1940f7b6040f55207f6adf30585fbe5",
     "revision/supplemental/verification/SOFTWARE_CHECKS.json": "e10c5cbb60877616c86c52183a72e40c996ba09d5274c00ae8ac806233a87117",
@@ -210,10 +210,21 @@
     "tests/test_repository_launcher.py": "94d81c242e71b152356b3935ab6e58755e785cc56d04ba98e76ba93c56fb5ae3",
     "tests/test_repository_safety.py": "79a47a081f00963a1dc3aff8abf1ce58c8408a11de0b8851a1701d1103229141",
     "tests/test_supplemental_tools.py": "2ba081dca5f436e0984938d777fee0dc90874585c37283eca1132691e2fc53c1",
-    "LICENSE": "8584bf11fca943ed617663c95cc18e7b190c8cf97716c560c8cc5e7db0124b15"
+    "LICENSE": "8584bf11fca943ed617663c95cc18e7b190c8cf97716c560c8cc5e7db0124b15",
+    "revision/evidence/source_data/matched_latent/README.md": "39461acc325014bc353aeab2a76a25f95dee23db984be9c29ab8370b78567bf9",
+    "revision/evidence/source_data/matched_latent/SOURCE_DATA_INDEX.json": "f53632b25f2d3b6a02f8fef7f816d28ffc729d37c4b7dd1d0384db4c8a10873f",
+    "revision/evidence/source_data/matched_latent/basic_vae_latent_per_case.csv": "284085b6bb8d001861fe052c67e2d125cb0b406217c59663a4fb15bd2ba9f948",
+    "revision/evidence/source_data/matched_latent/basic_vae_latent_run_identity.json": "fb9d068a08c70dbc693bf58a888452947e631778edd0fa33a771f8195d6e4d07",
+    "revision/evidence/source_data/matched_latent/basic_vae_latent_threshold.json": "fb1e46eb14c9f6d00384d4e241aee82180464de02d8e1136ed95dd655743d05e",
+    "revision/evidence/source_data/matched_latent/five_split_validation.csv": "418a1d46c02d3fb9ecc2f38abe144e24db2811e7acc0a44e1bce23234a5ee630",
+    "revision/evidence/source_data/matched_latent/matched_parent_differences.csv": "9607ec69a22e10b052321d2d88037715b61c55e34e625eca2d84bffcf352e6af",
+    "revision/evidence/source_data/matched_latent/matched_summary.json": "4b68660fdb855698e601b59c55995b0e25d68a6cb67291eccea46f59c373fdb6",
+    "revision/evidence/source_data/matched_latent/run_matched.py": "1c0bacfbc7ad017ab5c7f6237449d9cc2be6d8749cebcebfe71cad3c575bfa78",
+    "revision/evidence/source_data/matched_latent/summarize_matched.py": "eb2d310d0dae252fc6d0d6b08db10aaf068875a42be6df952786f69d2bffc530",
+    "revision/evidence/source_data/matched_latent/.gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
   },
   "synthetic_grid_inventory": {
-    "distribution": "Existing Baidu Netdisk link confirmed by author; data excluded from direct GitHub upload",
+    "distribution": "Exact replay of the frozen procedural grids and an author-designated synthetic-data access link. Input identity is determined by the frozen manifest.",
     "count": 5000,
     "installed_path": "revision/protocol/grids",
     "manifest": "revision/protocol/manifest.json",
@@ -227,7 +238,7 @@
     "existing_per_file_hashes": "revision/protocol/manifest.json",
     "exact_restore_entry": "python revision/restore_benchmark.py"
   },
-  "historical_records_policy": "Inner EXPORT_PROVENANCE/VERIFICATION and release records retain original scopes and hashes. Data are supplied through the author-confirmed original Baidu share. Duplicate documents were consolidated; all scientific results and current paths are preserved in all_nonarray_files. No ZIP delivery is required.",
+  "historical_records_policy": "Historical export and verification records retain their original scope. The data guide identifies the frozen evaluation grids and the historical mesh collection.",
   "excluded_original_files": {
     "README.md": "Replaced by accurate current/historical workflow documentation; unverified physical-generator/data lineage claims are not propagated.",
     "plot_comparison.py": "Not in training/export dependency closure; outdated manuscript figures and implicit training removed from the release.",
@@ -654,7 +665,7 @@
       "scope": "document distribution update or historically recorded test-fixture correction; no frozen production source edit"
     }
   },
-  "updated_utc": "2026-10-29T02:38:42.974504+00:00",
+  "updated_utc": "2026-12-01T13:52:18+00:00",
   "pruning": {
     "basis": "duplicate explanatory documents only",
     "removed": [
@@ -718,5 +729,43 @@
     "new_software_tests": 0,
     "scientific_payload_changed": false,
     "third_party_terms_changed": false
+  },
+  "second_round_github_upload": {
+    "scope": "Second-round GitHub upload files prepared from the local repository and supplementary scalar addendum.",
+    "updated_documentation": [
+      "README.md",
+      "docs/DATA_ACCESS.md",
+      "docs/DATA_ACCESS.json"
+    ],
+    "addendum": "revision/evidence/source_data/matched_latent",
+    "addendum_file_count": 10,
+    "analysis_checks": {
+      "matched_scalar_summary_replayed": true,
+      "matched_parent_difference_rows_replayed": 6000,
+      "new_inference_or_training": false,
+      "remote_archive_contents_verified": false
+    },
+    "public_upload_performed_by_preparation": false,
+    "secondary_contrasts_index_pin": {
+      "file": "revision/supplemental/secondary_contrasts.py",
+      "previous_index_sha256": "88c14f0b05fe29bbcec47a91c9852a67105bf8d946638cdb43bd70b7bf223b04",
+      "current_index_sha256": "758227198e3c068a9037260d8038dbae6c946ffa855604f7c5c3ac900b72952c",
+      "source_values_changed": false,
+      "bounded_verification": {
+        "contrasts.csv": {
+          "numeric_values_compared": 100,
+          "max_absolute_difference": 0.0
+        },
+        "seed_differences.csv": {
+          "numeric_values_compared": 120,
+          "max_absolute_difference": 0.0
+        },
+        "parent_differences.csv": {
+          "numeric_values_compared": 3000,
+          "max_absolute_difference": 0.0
+        }
+      }
+    },
+    "git_byte_preservation_rule": "revision/evidence/source_data/matched_latent/.gitattributes"
   }
 }

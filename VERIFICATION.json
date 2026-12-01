@@ -1,7 +1,7 @@
 {
   "format": "geovae-outer-repository-verification-v1",
-  "updated_utc": "2026-10-29T02:38:42.974504+00:00",
-  "status": "DIRECT_GITHUB_DIRECTORY_CHECKED_AUTHOR_CONFIRMED_BAIDU_LINK",
+  "updated_utc": "2026-12-01T13:52:18+00:00",
+  "status": "SECOND_ROUND_GITHUB_UPLOAD_FILES_PREPARED",
   "current_engine_source_sha256": "2bbb423c62e8ca17cd8045d98cc62fcd123d0a0ade27c6dd2ef72cd52c91d5c3",
   "historical_records": {
     "path": "revision/VERIFICATION.json",
@@ -108,7 +108,7 @@
     "legacy/config/default.yaml": "b22f79e7eece621d07a7bd62d277cee62efc7fcba93aefe48ad08cbe2b13bb87",
     "revision/supplemental/README.md": "d5a3b5cf6033a347fcffff80aa16997a68de6513fa8ff0879512f79266da7b31",
     "revision/supplemental/complex_examples.py": "9035439d51f3cc952f5a419d6d66e98b3838d529014cfd65a435b06c3406b7ba",
-    "revision/supplemental/secondary_contrasts.py": "6a76333cb3c9c3d1c0e0ac073be7be7d11f97047880bc931875b4ea6bb10dc33",
+    "revision/supplemental/secondary_contrasts.py": "9244384c5ac730a0508d7a045ee0bf993b2faf022070d682070005c00406957b",
     "revision/supplemental/reference/SOURCE_PROVENANCE.json": "6a13178ffed87cec1e4b1897729de8185d62c0030687c1662b682aa8e3a9bf38",
     "revision/supplemental/reference/complex_synthetic_selection.json": "f9b6cee797e702ca9b7e26ab33af578c093fa5e26d5c7683b0b34ad0005861ab",
     "revision/supplemental/reference/render_complex_synthetic.py": "80a973a393eb75e3624ff9317d5a5807b496f8ca2866771ecbadc36947f21d64",
@@ -124,15 +124,26 @@
     "tests/test_data_distribution.py": "243df129f85041d33001576d5e6a715c49ac15bb21675e421c13381827f9b5b5",
     "revision/restore_benchmark.py": "1366fc5e4089b9a3069e006ae5d0e500ebac606ddb6a6850714fa0b81b784ea0",
     "revision/restore_benchmark_validation.json": "bf7dfcde6b3e5bb320485d8680f6a0d9a3d4e899d796153955f0352278ed7c33",
-    "README.md": "e15485a4aa4b37a3162989ffa3648d375f880b4b01c486ce6087070ca64f3b8e",
+    "README.md": "bb5863f946625a05b7259626b8f15cce9a4ddf3f9f609c3093f7d43500daf58f",
     "revision/README.md": "887a7f76a8ce0f12157e4a4846136fcd2fdef8935371201aba5a929fe8c0b655",
-    "docs/DATA_ACCESS.md": "e5227476d9c4a2109f1e22ea2f6b0a96db63f5eac19bb87a2b025b09e3c13a40",
-    "docs/DATA_ACCESS.json": "1e9a752fd656c2132662f4092a1676f94611f7c4e53b6cd36079b8a49c701426",
+    "docs/DATA_ACCESS.md": "a4c3b4cc2c2a04a4a695952dba6be819553bcf70e1691037d628e7cddd226909",
+    "docs/DATA_ACCESS.json": "216c11caf3932341fe5ebcce0f4e96ebe3e6a2a183c64b47800fbbf4edd0ce82",
     "revision/evidence/source_data/README.md": "5fd311d63837c89c57e3c62eed6e0b92d53ed6bb9c533cd6bde8c3e20202eb9c",
     "revision/evidence/source_data/SOURCE_DATA_INDEX.json": "758227198e3c068a9037260d8038dbae6c946ffa855604f7c5c3ac900b72952c",
     "LICENSE": "8584bf11fca943ed617663c95cc18e7b190c8cf97716c560c8cc5e7db0124b15",
     "LICENSING.md": "935aef70b71bda709125bfca2adba6d40e7965e8b76bfce4eef855b98caf31d0",
-    "revision/evidence/source_data/LICENSE_AND_SCOPE.md": "5cf757af6f3fa161ea2430d42633bc8f53e0590f57c6edb52879981fb687a840"
+    "revision/evidence/source_data/LICENSE_AND_SCOPE.md": "5cf757af6f3fa161ea2430d42633bc8f53e0590f57c6edb52879981fb687a840",
+    "revision/evidence/source_data/matched_latent/README.md": "39461acc325014bc353aeab2a76a25f95dee23db984be9c29ab8370b78567bf9",
+    "revision/evidence/source_data/matched_latent/SOURCE_DATA_INDEX.json": "f53632b25f2d3b6a02f8fef7f816d28ffc729d37c4b7dd1d0384db4c8a10873f",
+    "revision/evidence/source_data/matched_latent/basic_vae_latent_per_case.csv": "284085b6bb8d001861fe052c67e2d125cb0b406217c59663a4fb15bd2ba9f948",
+    "revision/evidence/source_data/matched_latent/basic_vae_latent_run_identity.json": "fb9d068a08c70dbc693bf58a888452947e631778edd0fa33a771f8195d6e4d07",
+    "revision/evidence/source_data/matched_latent/basic_vae_latent_threshold.json": "fb1e46eb14c9f6d00384d4e241aee82180464de02d8e1136ed95dd655743d05e",
+    "revision/evidence/source_data/matched_latent/five_split_validation.csv": "418a1d46c02d3fb9ecc2f38abe144e24db2811e7acc0a44e1bce23234a5ee630",
+    "revision/evidence/source_data/matched_latent/matched_parent_differences.csv": "9607ec69a22e10b052321d2d88037715b61c55e34e625eca2d84bffcf352e6af",
+    "revision/evidence/source_data/matched_latent/matched_summary.json": "4b68660fdb855698e601b59c55995b0e25d68a6cb67291eccea46f59c373fdb6",
+    "revision/evidence/source_data/matched_latent/run_matched.py": "1c0bacfbc7ad017ab5c7f6237449d9cc2be6d8749cebcebfe71cad3c575bfa78",
+    "revision/evidence/source_data/matched_latent/summarize_matched.py": "eb2d310d0dae252fc6d0d6b08db10aaf068875a42be6df952786f69d2bffc530",
+    "revision/evidence/source_data/matched_latent/.gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
   },
   "test_fixture_migration": {
     "record": "revision/test_fixture_changes.json",
@@ -240,5 +251,53 @@
     "new_software_tests": 0,
     "scientific_payload_changed": false,
     "third_party_terms_changed": false
+  },
+  "revision_round_2_comment_2": {
+    "documentation_files": [
+      "README.md",
+      "docs/DATA_ACCESS.md"
+    ],
+    "scope": "Document the author-reported historical mesh curation and the frozen-grid replay records.",
+    "scientific_payload_changed": false,
+    "new_software_tests": 0,
+    "new_training_runs": 0
+  },
+  "revision_round_2_upload_preparation": {
+    "scope": "Second-round GitHub upload files prepared from the local repository and supplementary scalar addendum.",
+    "updated_documentation": [
+      "README.md",
+      "docs/DATA_ACCESS.md",
+      "docs/DATA_ACCESS.json"
+    ],
+    "addendum": "revision/evidence/source_data/matched_latent",
+    "addendum_file_count": 10,
+    "analysis_checks": {
+      "matched_scalar_summary_replayed": true,
+      "matched_parent_difference_rows_replayed": 6000,
+      "new_inference_or_training": false,
+      "remote_archive_contents_verified": false
+    },
+    "public_upload_performed_by_preparation": false,
+    "secondary_contrasts_index_pin": {
+      "file": "revision/supplemental/secondary_contrasts.py",
+      "previous_index_sha256": "88c14f0b05fe29bbcec47a91c9852a67105bf8d946638cdb43bd70b7bf223b04",
+      "current_index_sha256": "758227198e3c068a9037260d8038dbae6c946ffa855604f7c5c3ac900b72952c",
+      "source_values_changed": false,
+      "bounded_verification": {
+        "contrasts.csv": {
+          "numeric_values_compared": 100,
+          "max_absolute_difference": 0.0
+        },
+        "seed_differences.csv": {
+          "numeric_values_compared": 120,
+          "max_absolute_difference": 0.0
+        },
+        "parent_differences.csv": {
+          "numeric_values_compared": 3000,
+          "max_absolute_difference": 0.0
+        }
+      }
+    },
+    "git_byte_preservation_rule": "revision/evidence/source_data/matched_latent/.gitattributes"
   }
 }

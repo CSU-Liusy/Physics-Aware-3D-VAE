@@ -1,8 +1,8 @@
-# GeoVAE: Sparse-Drillhole Orebody Reconstruction
+# Physics-Aware-3D-VAE
 
-Code and reproducibility materials for the manuscript **GeoVAE: A learned shape prior for three-dimensional orebody reconstruction from sparse drillhole samples**.
+Release package for the 3D VAE training and sparse-observation reconstruction workflow used in this repository.
 
-The repository retains its historical name, `Physics-Aware-3D-VAE`. The revised GeoVAE workflow is located in `revision/`, while the original mesh-based workflow is retained in `legacy/`.
+The original general mesh-training workflow is retained in `legacy/`. The revised GeoVAE training, evaluation, ablation and reviewer-reproduction files are collected in `revision/`, with a common `main.py` launcher. The historical repository name is retained; the revised benchmark evaluates a learned shape prior on procedural geometric shapes.
 
 ## What Is Included
 
@@ -43,7 +43,7 @@ The full classical comparison also requires a compatible MPSlib GENESIM executab
 
 ## Data And Paths
 
-- Revised benchmark manifest: `revision/protocol/manifest.json`; download the data from the Baidu link below and place its input arrays in `revision/protocol/grids/` (excluded from Git)
+- Revised benchmark manifest: `revision/protocol/manifest.json`; obtain the hash-matched arrays using [Download](#download) and place them in `revision/protocol/grids/` (excluded from Git)
 - Revised run outputs: an explicit directory such as `runs/esi_revision_v2/`
 - Original mesh workflow: supply your own authorized PLY inputs with `--ply-dir` or `--ply-file`, and an explicit `--output-dir`
 
@@ -59,13 +59,17 @@ python main.py --help
 python main.py --all --smoke --out runs/cpu_smoke
 ```
 
-The smoke command runs a small synthetic functional check without the 5,000-volume download. Before a complete run or the full test suite, download the Baidu data as described in [Download](#download). Then run:
+The smoke command runs a small synthetic functional check without the 5,000-volume dataset. Before a complete run or the full test suite, obtain the frozen inputs as described in [Download](#download). Then run:
 
 ```bash
 python main.py --all --out runs/esi_revision_v2
 ```
 
-This includes preparation, training, validation-only selection, main and ablation tests, local-candidate diagnostics, robustness and public finalization. Matching saved stages can resume. A smoke check does not reproduce the paper's scientific experiments. Running `python main.py` without arguments prints help and starts no training.
+This runs the original ten-configuration benchmark, including preparation, training, validation-only selection, main and ablation tests, local-candidate diagnostics, robustness and public finalization. Matching saved stages can resume. A smoke check does not reproduce the paper's scientific experiments. Running `python main.py` without arguments prints help and starts no training.
+
+## Second-round matched latent refinement
+
+The [matched latent-refinement addendum](revision/evidence/source_data/matched_latent/README.md) contains the Basic VAE + latent-refinement inference script, the four-configuration results for the frozen 750-volume test at seeds 11, 23 and 37, and aggregate results for five additional training–validation splits. The addendum provides the original and added per-case scalar paths for recomputing the four-method summary and parent-bootstrap comparisons. The inference script requires the matching frozen grids and trained checkpoints.
 
 ## Main Entry Modes
 
@@ -105,6 +109,7 @@ Physics-Aware-3D-VAE/
   requirements.txt
   run_tests.py
   README.md
+  LICENSE
   LICENSING.md
   REPOSITORY_MANIFEST.json
   VERIFICATION.json
@@ -136,51 +141,43 @@ All revision-specific implementations are in `revision/`. The outer `VERIFICATIO
 
 Current test-fixture changes remain recorded in `revision/test_fixture_changes.json`; production source and release evidence are preserved.
 
-## Related Work: VoxelOreGen
+## License
 
-For the related VoxelOreGen project, see:
+Copyright (c) 2026 Shuyi Liu, Lin Bi, Zhuo Wang, and Jinbo Li.
 
-> [https://github.com/CSU-Liusy/VoxelOreGen](https://github.com/CSU-Liusy/VoxelOreGen)
+Author-owned source code is licensed under the MIT License, permitting commercial use, modification, and redistribution. Copies must retain the copyright and license notices.
 
-The revised benchmark distributed here uses procedural geometric shapes. Its provenance is defined by the bundled protocol; it is not asserted to originate from VoxelOreGen or an ADR simulation.
+Third-party materials retain their respective licenses. Datasets, model weights, and manuscript figures are not covered by this code license.
+
+See [LICENSE](LICENSE) for the full terms and [LICENSING.md](LICENSING.md) for scope.
+
+## Synthetic data provenance
+
+The historical [VoxelOreGen](https://github.com/CSU-Liusy/VoxelOreGen) collection contains 20,000 candidate meshes generated with five procedures applied to each of 4,000 seeds. The original model was pretrained on the full collection. For the historical curated subset, the authors visually assessed shape and morphological variation and considered file size as a practical indicator of surface detail and processing cost. They retained all five outputs from each of 1,000 selected seed groups. This yielded 5,000 historical curated meshes, with 1,000 meshes per procedure and a further 15,000 candidate meshes in the historical collection.
+
+The revised quantitative evaluation uses the separately generated `procedural-lens-v1` benchmark of 5,000 binary occupancy grids. Its manifest records grid identities, split assignments, replay parameters, seeds and file hashes. The archived records do not provide a per-file correspondence between historical mesh filenames and those frozen grid identifiers.
 
 ## Download
 
-### Revised 5,000-Volume Benchmark
+### Frozen 5,000-volume evaluation benchmark
 
-The revised benchmark contains 5,000 synthetic volumes from 1,000 generating parents. The training, validation and test partitions contain 3,500, 750 and 750 volumes, respectively, with generating parents kept separate across partitions.
+The evaluation benchmark contains 1,000 generating parents, with five grids per parent. Its parent-disjoint train, validation and test partitions contain 3,500, 750 and 750 grids. The following author-designated share is an access entry for synthetic data. Actual benchmark inputs must match the frozen manifest.
 
-- **Download:** [Baidu Netdisk](https://pan.baidu.com/s/1yfQY1he1xiwN17aZ6kE0jw?pwd=gq2p)
-- **Extraction code:** `gq2p`
+> **Download link:** [https://pan.baidu.com/s/1yfQY1he1xiwN17aZ6kE0jw?pwd=gq2p](https://pan.baidu.com/s/1yfQY1he1xiwN17aZ6kE0jw?pwd=gq2p)  
+> **Extraction Code:** `gq2p`
 
-Data are distributed separately from the GitHub repository. Place the 5,000 manifest-matched `.npy` arrays in `revision/protocol/grids/`, keeping the supplied `revision/protocol/manifest.json` unchanged.
-
-Alternatively, reconstruct the benchmark arrays from the bundled generator and frozen parameters:
+Place the 5,000 matching `.npy` inputs in `revision/protocol/grids/`. The archived generator also reconstructs them from the recorded parameters. From the repository root, use the following commands to reconstruct the grids when needed and check the resulting inputs:
 
 ```bash
 python revision/restore_benchmark.py
-```
-
-After obtaining the benchmark arrays, run the preparation check before training:
-
-```bash
 python main.py --prepare --out runs/esi_revision_v2
 ```
 
-See [docs/DATA_ACCESS.md](docs/DATA_ACCESS.md) for the expected input layout and manifest validation.
+The bytes served by the data share have not been independently checked against the manifest. See [docs/DATA_ACCESS.md](docs/DATA_ACCESS.md) for the input layout and validation.
 
-### Additional 15,000 Virtual Orebody Objects
+### Additional 15,000 historical candidate meshes
 
-The revised benchmark contains 5,000 volumes manually selected from a larger collection of 20,000 virtual orebody objects. The remaining 15,000 objects are released separately as supplementary geometry data.
+The separately listed historical archive `mining_ply_data.zip` provides the access entry for the 15,000 remaining VoxelOreGen candidate meshes. Keep these PLY files with the historical mesh workflow.
 
-- **Archive:** `mining_ply_data.zip`
-- **Download:** [Baidu Netdisk](https://pan.baidu.com/s/1R6bvNRcXQahQMayiiiWYHw?pwd=nn8i)
-- **Extraction code:** `nn8i`
-
-These additional objects are outside the revised 5,000-volume benchmark and its training, validation and test partitions. They are provided for supplementary exploration and reuse.
-
-Keep this supplementary archive separate from `revision/protocol/grids/`, which is reserved for the manifest-matched benchmark arrays used by the revised workflow.
-
-```bash
-python main.py --prepare --out runs/esi_revision_v2
-```
+- [Baidu Netdisk](https://pan.baidu.com/s/1R6bvNRcXQahQMayiiiWYHw?pwd=nn8i)
+- Extraction code `nn8i`
